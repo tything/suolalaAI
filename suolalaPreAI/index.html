@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>索拉拉生辰八字古诗词推荐</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎋 索拉拉生辰八字古诗词推荐</h1>
+            <p class="subtitle">输入您的生日，获取专属古诗词推荐</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <h2>请输入您的生辰信息</h2>
+                <form id="birthForm">
+                    <div class="form-group">
+                        <label for="year">出生年份：</label>
+                        <input type="number" id="year" min="1900" max="2100" required placeholder="例如：1990">
+                    </div>
+                    <div class="form-group">
+                        <label for="month">出生月份：</label>
+                        <input type="number" id="month" min="1" max="12" required placeholder="例如：5">
+                    </div>
+                    <div class="form-group">
+                        <label for="day">出生日期：</label>
+                        <input type="number" id="day" min="1" max="31" required placeholder="例如：15">
+                    </div>
+                    <div class="form-group">
+                        <label for="hour">出生时辰：</label>
+                        <select id="hour" required>
+                            <option value="">请选择</option>
+                            <option value="0">子时 (23:00-00:59)</option>
+                            <option value="1">丑时 (01:00-02:59)</option>
+                            <option value="2">寅时 (03:00-04:59)</option>
+                            <option value="3">卯时 (05:00-06:59)</option>
+                            <option value="4">辰时 (07:00-08:59)</option>
+                            <option value="5">巳时 (09:00-10:59)</option>
+                            <option value="6">午时 (11:00-12:59)</option>
+                            <option value="7">未时 (13:00-14:59)</option>
+                            <option value="8">申时 (15:00-16:59)</option>
+                            <option value="9">酉时 (17:00-18:59)</option>
+                            <option value="10">戌时 (19:00-20:59)</option>
+                            <option value="11">亥时 (21:00-22:59)</option>
+                        </select>
+                    </div>
+                    <button type="submit" id="submitBtn">生成生辰八字并推荐古诗词</button>
+                </form>
+            </div>
+
+            <div class="result-section" id="resultSection" style="display: none;">
+                <h2>您的生辰八字</h2>
+                <div class="bazi-display" id="baziDisplay"></div>
+
+                <h2>推荐古诗词</h2>
+                <div class="poetry-display" id="poetryDisplay">
+                    <div class="loading" id="loading">
+                        <div class="spinner"></div>
+                        <p>正在为您生成推荐...</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>索拉拉生辰八字古诗词推荐</p>
+        </footer>
+    </div>
+
+    <script src="bazi.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
